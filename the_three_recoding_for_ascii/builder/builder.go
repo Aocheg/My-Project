@@ -11,6 +11,7 @@ func NewArtBuilder() *ArtBuilder {
 	return &ArtBuilder{"", "normal"}
 }
 
+
 func (a *ArtBuilder) AddText(t string) *ArtBuilder {
 	a.t += t
 	return a
