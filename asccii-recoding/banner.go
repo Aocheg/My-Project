@@ -10,7 +10,7 @@ import (
 func LoadBanner(filename string) (map[rune][]string, error) {
 
 	file, err := os.ReadFile(filename)
-	if err != nil {
+ if err != nil {
 		return nil, fmt.Errorf("Error reading file")
 	}
 
