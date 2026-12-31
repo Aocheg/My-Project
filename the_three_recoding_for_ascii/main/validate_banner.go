@@ -4,7 +4,8 @@ import (
 	"errors"
 )
 
-func ValidateBanner(banner map[rune][]string) error {
+func ValidateBanner(banner map[rune]
+[]string) error {
 	if banner == nil {
 		return errors.New("baaner is nil")
 	}
