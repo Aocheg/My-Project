@@ -17,7 +17,6 @@ func (a *ArtBuilder) AddText(t string) *ArtBuilder {
 	return a
 }
 
-
 func (a *ArtBuilder) SetStyle(s string) *ArtBuilder {
 	if s != "normal" && s != "bold" && s != "italic" && s != "outline" {
 		panic("invalid style")
