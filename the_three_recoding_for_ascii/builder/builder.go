@@ -26,7 +26,6 @@ func (a *ArtBuilder) SetStyle(s string) *ArtBuilder {
 	return a
 }
 
-
 func (a *ArtBuilder) Build() string {
 	r := make([]string, 8)
 
