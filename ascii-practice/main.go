@@ -4,6 +4,7 @@ import (
 	"fmt"
 )
 
+
 func main() {
 
 	input, err := GetInputArgs()
