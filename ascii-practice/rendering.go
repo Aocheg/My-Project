@@ -5,7 +5,6 @@ import (
 	"strings"
 )
 
-
 func RenderText(input string, asciiMap map[rune][]string) {
 
 	lines := strings.Split(input, "\n")
