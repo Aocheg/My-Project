@@ -6,7 +6,6 @@ type ArtBuilder struct {
 	t, s string
 }
 
-
 func NewArtBuilder() *ArtBuilder {
 	return &ArtBuilder{"", "normal"}
 }
