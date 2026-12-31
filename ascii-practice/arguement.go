@@ -12,7 +12,6 @@ func GetInputArgs() (string, error) {
 	}
 	input := os.Args[1]
 
-	
 // if input == "" {
 	// 	return "", fmt.Errorf("error: empty input")
 	// }
