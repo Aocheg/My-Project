@@ -3,6 +3,7 @@ package main
 import "fmt"
 
 func GeneratePattern(c rune) []string {
+
 	patterns := map[rune][]string{
 		'A': {
 			"  ##  ",
