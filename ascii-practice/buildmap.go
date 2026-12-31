@@ -1,6 +1,7 @@
 package main
 
-func BuildAsciiMap(lines []string) map[rune][]string {
+func BuildAsciiMap(lines []string) 
+map[rune][]string {
 	asciiMap := make(map[rune][]string)
 
 	char := ' '
