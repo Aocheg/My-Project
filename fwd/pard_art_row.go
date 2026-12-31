@@ -2,6 +2,7 @@ package main
 
 import "strings"
 
+
 func PadArtRows(rows []string, width int) 
 []string {
 	if width <= 0 {
