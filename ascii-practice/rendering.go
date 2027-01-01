@@ -17,6 +17,7 @@ func RenderText(input string, asciiMap map[rune][]string) {
 
 		output := make([]string, 8)
 
+
 		// for row := 0; row < 8; row++ {
 		for _, ch := range word {
 			validChar, ok := asciiMap[ch]
